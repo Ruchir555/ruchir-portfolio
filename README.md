@@ -2,6 +2,8 @@
 
 A static portfolio for quantum research and scientific computing.
 
+[Visit Ruchir Tullu’s portfolio](https://ruchir555.github.io/ruchir-portfolio/)
+
 ## Files
 
 - `index.html`: biography, research, skills, education, and contact information.
